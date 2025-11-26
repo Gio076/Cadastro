@@ -4,6 +4,7 @@ h1{
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     background-color: rgb(245, 216, 172);
     color: rgb(133, 121, 89);
+    border-radius: 10px;
 }
 
 .form{
@@ -16,4 +17,10 @@ h1{
 
 body{
     background-color: antiquewhite;
+}
+
+input{
+    background-color: rgb(255, 239, 215);
+    border-radius: 5px;
+    border-color: rgb(240, 235, 220);
 }

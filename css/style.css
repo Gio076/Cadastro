@@ -1,0 +1,19 @@
+h1{
+    display: flex; 
+    justify-self: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(245, 216, 172);
+    color: rgb(133, 121, 89);
+}
+
+.form{
+    display: flex; 
+    justify-self: center;
+    background-color: rgb(255, 239, 215);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+}
+
+body{
+    background-color: antiquewhite;
+}
